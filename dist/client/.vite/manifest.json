@@ -1,0 +1,80 @@
+{
+  "_Card-B472SKIf.css": {
+    "file": "assets/Card-B472SKIf.css",
+    "src": "_Card-B472SKIf.css"
+  },
+  "_Card-BtMsYwMT.js": {
+    "file": "assets/Card-BtMsYwMT.js",
+    "name": "Card",
+    "imports": [
+      "_jsx-runtime-O8jBdmRZ.js"
+    ],
+    "css": [
+      "assets/Card-B472SKIf.css"
+    ]
+  },
+  "_jsx-runtime-O8jBdmRZ.js": {
+    "file": "assets/jsx-runtime-O8jBdmRZ.js",
+    "name": "jsx-runtime"
+  },
+  "app/root.tsx?__react-router-build-client-route": {
+    "file": "assets/root-BHnlAf6h.js",
+    "name": "root",
+    "src": "app/root.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-O8jBdmRZ.js"
+    ],
+    "css": [
+      "assets/root-DqBVDSZM.css"
+    ]
+  },
+  "app/routes/_index.tsx?__react-router-build-client-route": {
+    "file": "assets/_index-CpAre0G8.js",
+    "name": "_index",
+    "src": "app/routes/_index.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-O8jBdmRZ.js",
+      "_Card-BtMsYwMT.js"
+    ],
+    "css": [
+      "assets/_index-CNK6R4Sf.css"
+    ]
+  },
+  "app/routes/components.$name.tsx?__react-router-build-client-route": {
+    "file": "assets/components._name-Dx43E31m.js",
+    "name": "components._name",
+    "src": "app/routes/components.$name.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-O8jBdmRZ.js",
+      "_Card-BtMsYwMT.js"
+    ],
+    "css": [
+      "assets/components-C5ZtSFXJ.css"
+    ]
+  },
+  "app/routes/pages.$name.tsx?__react-router-build-client-route": {
+    "file": "assets/pages._name-PW8vk4tQ.js",
+    "name": "pages._name",
+    "src": "app/routes/pages.$name.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-O8jBdmRZ.js",
+      "_Card-BtMsYwMT.js"
+    ],
+    "css": [
+      "assets/pages-sCk7pyAj.css"
+    ]
+  },
+  "node_modules/@react-router/dev/dist/config/defaults/entry.client.tsx": {
+    "file": "assets/entry.client-CZj8xMp_.js",
+    "name": "entry.client",
+    "src": "node_modules/@react-router/dev/dist/config/defaults/entry.client.tsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-O8jBdmRZ.js"
+    ]
+  }
+}

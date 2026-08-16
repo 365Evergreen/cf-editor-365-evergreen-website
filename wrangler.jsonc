@@ -1,0 +1,30 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "evergreen-editor",
+  "main": "./workers/app.ts",
+  "compatibility_date": "2026-08-14",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./build/client"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "evergreen-dev-db",
+      "database_id": "e36fe11b-2269-4a2c-95ff-7af6c1c6b446",
+      "migrations_dir": "./migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "STORAGE",
+      "bucket_name": "evergreen-dev-storage"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "editor.365evergreen.com",
+      "custom_domain": true
+    }
+  ]
+}

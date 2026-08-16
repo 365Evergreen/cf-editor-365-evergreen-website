@@ -1,0 +1,14 @@
+.container { padding: var(--space-6) var(--space-5); max-width: var(--container-max); margin: 0 auto; width: 100%; }
+.header { margin-bottom: var(--space-6); }
+.title { font-size: var(--text-3xl); }
+.createForm { margin-bottom: var(--space-6); padding: var(--space-5); background-color: var(--color-bg-subtle); border: 1px solid var(--color-border); border-radius: var(--radius-lg); }
+.createRow { display: flex; gap: var(--space-3); align-items: flex-end; }
+.createRow > div { flex: 1; }
+.table { width: 100%; border-collapse: collapse; }
+.table th { text-align: left; padding: var(--space-3) var(--space-4); font-size: var(--text-sm); font-weight: var(--weight-semibold); color: var(--color-text-muted); border-bottom: 2px solid var(--color-border); }
+.table td { padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--color-border); font-size: var(--text-sm); }
+.nameCell { font-weight: var(--weight-medium); }
+.deleteForm { display: inline; }
+.deleteBtn { font-size: var(--text-sm); font-weight: var(--weight-medium); color: var(--color-error); padding: var(--space-1) var(--space-2); border-radius: var(--radius-sm); transition: background-color var(--transition-fast); }
+.deleteBtn:hover { background-color: rgba(193, 67, 46, 0.1); }
+.empty { padding: var(--space-8); text-align: center; color: var(--color-text-muted); background-color: var(--color-bg-subtle); border-radius: var(--radius-lg); border: 1px dashed var(--color-border); }
